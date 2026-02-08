@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata: 
+  name: vol-pod
+spec:
+  containers:
+  - image: coolgourav147/nginx-custom
+    name: first
+    volumeMounts:
+      - mountPath: /data
+        name: volumemine
+  volumes:
+  - name: volumemine
+    emptyDir: {}
+
+
+        
